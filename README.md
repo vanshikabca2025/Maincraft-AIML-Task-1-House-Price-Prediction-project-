@@ -1,5 +1,5 @@
 Model Validation & Hyperparameter Tuning
-Model Validation, Overfitting Control & Hyperparameter Tuning using California Housing Dataset
+ Validation, Overfitting Control & Hyperparameter Tuning using California Housing Dataset
 📌 Project Overview
 This project focuses on Model Validation, Overfitting Control, and Hyperparameter Tuning using the California Housing Dataset.
 Multiple machine learning models were trained, evaluated, and optimized to improve prediction performance and reduce overfitting.
